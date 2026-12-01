@@ -2,6 +2,12 @@
   "id": "godot",
   "name": "Godot Plugin",
   "description": "Connect Godot 4.x Editor to OpenClaw AI assistant",
+  "contracts": {
+    "tools": [
+      "godot_execute",
+      "godot_sessions"
+    ]
+  },
   "configSchema": {
     "type": "object",
     "additionalProperties": false,
